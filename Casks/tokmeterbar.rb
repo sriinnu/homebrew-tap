@@ -1,10 +1,10 @@
 cask "tokmeterbar" do
-  version "1.28.0"
-  sha256 "ea6761bc8671deed93379eb641df9588c63e71e33844d41ae09e3aabda477e98"
+  version "1.29.0"
+  sha256 "13709576df62a16b7a28b2b1241282fd4333834c25a68915c38ef0e489d6c5d1"
 
   url "https://github.com/sriinnu/tokmeter/releases/download/v#{version}/TokmeterBar-#{version}.zip"
   name "TokmeterBar"
-  desc "Menu-bar token usage tracker for AI coding agents (Claude Code, Codex, Gemini, +21 more)"
+  desc "Menu bar tracker for AI coding agent token usage and costs"
   homepage "https://github.com/sriinnu/tokmeter"
 
   livecheck do
@@ -19,9 +19,9 @@ cask "tokmeterbar" do
   app "TokmeterBar.app"
 
   zap trash: [
-    "~/Library/Preferences/com.sriinnu.tokmeterbar.plist",
     "~/Library/Application Support/com.sriinnu.tokmeterbar",
     "~/Library/Caches/com.sriinnu.tokmeterbar",
     "~/Library/HTTPStorages/com.sriinnu.tokmeterbar",
+    "~/Library/Preferences/com.sriinnu.tokmeterbar.plist",
   ]
 end

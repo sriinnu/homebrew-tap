@@ -1,8 +1,8 @@
 class Fiche < Formula
   desc "Cache-safe hybrid optical & deterministic text context compiler + local proxy"
   homepage "https://github.com/sriinnu/fiche"
-  url "https://registry.npmjs.org/@sriinnu/fiche/-/fiche-0.21.2.tgz"
-  sha256 "1f4a06afaf2c6cb92c0779c22223ca738e5501d94bc50acfe55a408c20700309"
+  url "https://registry.npmjs.org/@sriinnu/fiche/-/fiche-0.21.3.tgz"
+  sha256 "b360e974b66b38b7c5eac30e3c671758d7181ae40871725a0ad0cf1727172b29"
   license "MIT"
 
   depends_on "node"
