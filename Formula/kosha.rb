@@ -1,8 +1,8 @@
 class Kosha < Formula
   desc "AI model registry: discover models, pricing, routes and spend across providers"
   homepage "https://github.com/sriinnu/kosha-discovery"
-  url "https://registry.npmjs.org/@sriinnu/kosha-discovery/-/kosha-discovery-1.18.2.tgz"
-  sha256 "514da20490ae2224d598ebeca5a533df9db6fc977108bdf990a96c373b11b816"
+  url "https://registry.npmjs.org/@sriinnu/kosha-discovery/-/kosha-discovery-1.18.3.tgz"
+  sha256 "d4ca236da112dfa7c4d83dbd0e578f662e9140db32fe788e8f1b117c3c171a2a"
   license "MIT"
 
   depends_on "node"
