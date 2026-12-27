@@ -1,6 +1,6 @@
 cask "fichebar" do
-  version "0.21.5"
-  sha256 "71149f4856227fe7103b1604c3d40a408002dbbe62a4e17fbb0583f0d031feb8"
+  version "0.21.6"
+  sha256 "1083ea9d31f857cd8b7dec7bbc69e3daba77ae8f2b5472471d9c23c270b59e01"
 
   url "https://github.com/sriinnu/fiche/releases/download/v#{version}/FicheBar-#{version}.zip"
   name "FicheBar"
