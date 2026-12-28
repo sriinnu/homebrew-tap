@@ -18,6 +18,7 @@ brew install sriinnu/tap/<cask-name>
 | `llmbar` | LLM Bar — menu-bar view of local LLMs (llama.cpp, Ollama, HF) and Claude Code cloud lanes with live health (was `sakshibar`) | [sriinnu/llm-bar](https://github.com/sriinnu/llm-bar) |
 | `tokmeterbar` | TokmeterBar — menu-bar token usage tracker for AI coding agents | [sriinnu/tokmeter](https://github.com/sriinnu/tokmeter) |
 | `fichebar` | FicheBar — native menu-bar control center for Fiche context compiler | [sriinnu/fiche](https://github.com/sriinnu/fiche) |
+| `flash` | Flash — screen-edge alerts for security keys, keychain dialogs and waiting terminal prompts | [sriinnu/flash](https://github.com/sriinnu/flash) |
 
 ## Available formulae
 
@@ -29,7 +30,9 @@ brew install sriinnu/tap/<cask-name>
 
 ## Updating
 
-Casks auto-update via Sparkle once installed. For new versions through Homebrew:
+If you installed Flash with Homebrew, run `brew upgrade --cask sriinnu/tap/flash`. For a manual installation, download the latest [Flash release](https://github.com/sriinnu/flash/releases/latest). Some other apps also update through Sparkle.
+
+Homebrew can upgrade all eligible packages in one command.
 
 ```bash
 brew upgrade
