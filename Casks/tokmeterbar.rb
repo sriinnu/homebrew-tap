@@ -1,6 +1,6 @@
 cask "tokmeterbar" do
-  version "1.30.4"
-  sha256 "898b2288cd2bf56fbf164a0aea73e44bb8fdac3d6280b0199f57a20d9c8b4e6f"
+  version "1.30.5"
+  sha256 "2e05784fb314bc2cde49b6e142199eeee57f158edd902dcd9f2e15a3fcae105a"
 
   url "https://github.com/sriinnu/tokmeter/releases/download/v#{version}/TokmeterBar-#{version}.zip"
   name "TokmeterBar"
